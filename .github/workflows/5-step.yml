@@ -65,7 +65,7 @@ jobs:
         uses: actions/github-script@v6
         env:
           commit_messages: ${{ toJson(github.event.client_payload.branch_commit_messages) }}
-          keyword: "tracker"
+          keyword: "track"
         with:
           script: |
             // Load commit messages and keyword
